@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/Chleba/netscanner/releases/464638112",
-  "assets_url": "https://api.github.com/repos/Chleba/netscanner/releases/464638112/assets",
-  "upload_url": "https://uploads.github.com/repos/Chleba/netscanner/releases/464638112/assets{?name,label}",
-  "html_url": "https://github.com/Chleba/netscanner/releases/tag/v0.7.3",
-  "id": 464638112,
+  "url": "https://api.github.com/repos/Chleba/netscanner/releases/465572984",
+  "assets_url": "https://api.github.com/repos/Chleba/netscanner/releases/465572984/assets",
+  "upload_url": "https://uploads.github.com/repos/Chleba/netscanner/releases/465572984/assets{?name,label}",
+  "html_url": "https://github.com/Chleba/netscanner/releases/tag/v0.7.4",
+  "id": 465572984,
   "author": {
     "login": "Chleba",
     "id": 202436,
@@ -25,21 +25,33 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOK4EQyM4bsdCg",
-  "tag_name": "v0.7.3",
+  "node_id": "RE_kwDOK4EQyM4bwBR4",
+  "tag_name": "v0.7.4",
   "target_commitish": "main",
-  "name": "v0.7.3",
+  "name": "v0.7.4",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-01T10:52:15Z",
-  "updated_at": "2026-12-01T11:01:36Z",
-  "published_at": "2026-12-01T10:56:52Z",
+  "created_at": "2026-12-01T23:00:24Z",
+  "updated_at": "2026-12-01T23:01:57Z",
+  "published_at": "2026-12-01T23:01:57Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/Chleba/netscanner/tarball/v0.7.3",
-  "zipball_url": "https://api.github.com/repos/Chleba/netscanner/zipball/v0.7.3",
-  "body": "## IPv6 support\r\n - IPv6 host discovery: ping sweep for small ranges, automatic neighbor-discovery mode for large ones\r\n - MAC address + vendor lookup for IPv6 hosts (NDP)\r\n - IPv6 targets in `scan` and `ports`, incl. `fe80::1%eth0` link-local syntax\r\n - IPv6 addresses in `interfaces`, IPv6 flows counted in the Traffic tab\r\n - Full ICMPv6 packet labels in the dump (router solicit/advert, errors, …)\r\n\r\n ## Hostnames\r\n - mDNS fallback resolves `.local` devices that plain reverse-DNS misses (#64 - thanks @omelia-iliffe)\r\n - Works everywhere: Discovery, Ports, TUI and CLI\r\n\r\n ## CLI\r\n - New one-shot subcommands: `scan`, `wifi`, `ports`, `interfaces` - with stable `--json` output for scripts/agents\r\n - Cleaner help output",
+  "tarball_url": "https://api.github.com/repos/Chleba/netscanner/tarball/v0.7.4",
+  "zipball_url": "https://api.github.com/repos/Chleba/netscanner/zipball/v0.7.4",
+  "body": "- fix ipv6 for non-linux machines (kudos to @botantony)",
+  "reactions": {
+    "url": "https://api.github.com/repos/Chleba/netscanner/releases/465572984/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  },
   "mentions_count": 1
 }
