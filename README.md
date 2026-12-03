@@ -14,11 +14,11 @@ x install netscanner
 
 ## Code insight
 
-Total: **9,272** lines of code across **45** files in the top 5 languages.
+Total: **9,276** lines of code across **45** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 9,166 | 485 | 1,029 | 40 |
+| Rust | 9,170 | 485 | 1,029 | 40 |
 | Toml | 99 | 1 | 5 | 2 |
 | Json | 7 | 0 | 0 | 1 |
 | Markdown | 0 | 236 | 43 | 2 |
@@ -30,27 +30,27 @@ Total: **9,272** lines of code across **45** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.7.3` (2026-12-01)
+- **Latest**: `v0.7.4` (2026-12-01)
 - **Last commit**: 2026-12-01
 
 ## Popularity
 
-- **Stars**: 1,911 · **Forks**: 63 · **Open issues**: 47 · **Contributors**: 14
+- **Stars**: 1,912 · **Forks**: 64 · **Open issues**: 47 · **Contributors**: 15
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 13 · **Open PRs**: 1 · **Closed issues**: 40 · **Open issues**: 7 · **Commits**: 194
+- **Releases**: 22 · **Merged PRs**: 14 · **Open PRs**: 0 · **Closed issues**: 41 · **Open issues**: 6 · **Commits**: 196
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 0 | 1 | 0 | 1 | 10 |
-| last60d | 2026-10-02 | 1 | 0 | 1 | 0 | 1 | 10 |
-| 90d | 2026-09-02 | 1 | 0 | 1 | 0 | 1 | 10 |
-| last180d | 2026-06-04 | 2 | 0 | 1 | 0 | 2 | 16 |
-| 360d | 2025-12-06 | 3 | 1 | 1 | 3 | 2 | 20 |
-| last720d | 2024-12-11 | 4 | 2 | 1 | 11 | 3 | 25 |
+| 30d | 2026-11-03 | 2 | 1 | 0 | 1 | 0 | 12 |
+| last60d | 2026-10-04 | 2 | 1 | 0 | 1 | 0 | 12 |
+| 90d | 2026-09-04 | 2 | 1 | 0 | 1 | 0 | 12 |
+| last180d | 2026-06-06 | 3 | 1 | 0 | 1 | 1 | 18 |
+| 360d | 2025-12-08 | 4 | 2 | 0 | 4 | 1 | 22 |
+| last720d | 2024-12-13 | 5 | 3 | 0 | 12 | 2 | 27 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for netscanner lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:56:06Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:11:35Z._
