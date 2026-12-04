@@ -43,15 +43,15 @@
   "body": "- fix ipv6 for non-linux machines (kudos to @botantony)",
   "reactions": {
     "url": "https://api.github.com/repos/Chleba/netscanner/releases/465572984/reactions",
-    "total_count": 1,
-    "+1": 1,
+    "total_count": 6,
+    "+1": 2,
     "-1": 0,
     "laugh": 0,
-    "hooray": 0,
+    "hooray": 1,
     "confused": 0,
-    "heart": 0,
-    "rocket": 0,
-    "eyes": 0
+    "heart": 1,
+    "rocket": 1,
+    "eyes": 1
   },
   "mentions_count": 1
 }
