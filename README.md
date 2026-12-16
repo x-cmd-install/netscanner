@@ -35,7 +35,7 @@ Total: **9,276** lines of code across **45** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,919 · **Forks**: 64 · **Open issues**: 47 · **Contributors**: 15
+- **Stars**: 1,920 · **Forks**: 64 · **Open issues**: 47 · **Contributors**: 15
 
 ## Totals (cumulative)
 
@@ -45,12 +45,12 @@ Total: **9,276** lines of code across **45** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 1 | 0 | 1 | 0 | 11 |
-| last60d | 2026-10-16 | 2 | 1 | 0 | 1 | 0 | 12 |
-| 90d | 2026-09-16 | 2 | 1 | 0 | 1 | 0 | 12 |
-| last180d | 2026-06-18 | 3 | 1 | 0 | 1 | 0 | 18 |
-| 360d | 2025-12-20 | 4 | 2 | 0 | 3 | 1 | 22 |
-| last720d | 2024-12-25 | 5 | 3 | 0 | 12 | 2 | 27 |
+| 30d | 2026-11-16 | 2 | 1 | 0 | 1 | 0 | 11 |
+| last60d | 2026-10-17 | 2 | 1 | 0 | 1 | 0 | 12 |
+| 90d | 2026-09-17 | 2 | 1 | 0 | 1 | 0 | 12 |
+| last180d | 2026-06-19 | 3 | 1 | 0 | 1 | 0 | 18 |
+| 360d | 2025-12-21 | 4 | 2 | 0 | 3 | 1 | 22 |
+| last720d | 2024-12-26 | 5 | 3 | 0 | 12 | 2 | 27 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for netscanner lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:35:18Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:56:01Z._
