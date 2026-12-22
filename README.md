@@ -45,12 +45,12 @@ Total: **9,276** lines of code across **45** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 1 | 0 | 1 | 0 | 8 |
-| last60d | 2026-10-22 | 2 | 1 | 0 | 1 | 0 | 12 |
-| 90d | 2026-09-22 | 2 | 1 | 0 | 1 | 0 | 12 |
-| last180d | 2026-06-24 | 3 | 1 | 0 | 1 | 0 | 18 |
-| 360d | 2025-12-26 | 4 | 2 | 0 | 3 | 1 | 22 |
-| last720d | 2024-12-31 | 5 | 3 | 0 | 12 | 2 | 26 |
+| 30d | 2026-11-22 | 2 | 1 | 0 | 1 | 0 | 8 |
+| last60d | 2026-10-23 | 2 | 1 | 0 | 1 | 0 | 12 |
+| 90d | 2026-09-23 | 2 | 1 | 0 | 1 | 0 | 12 |
+| last180d | 2026-06-25 | 3 | 1 | 0 | 1 | 0 | 18 |
+| 360d | 2025-12-27 | 4 | 2 | 0 | 3 | 1 | 22 |
+| last720d | 2025-01-01 | 5 | 3 | 0 | 12 | 2 | 26 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for netscanner lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:36:53Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:50:24Z._
