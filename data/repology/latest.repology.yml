@@ -28,9 +28,10 @@
   srcname: netscanner
   binnames:
     - netscanner
+    - netscanner-debuginfo
   visiblename: netscanner
-  version: 0.6.43
-  origversion: 0.6.43-alt1
+  version: 0.7.4
+  origversion: 0.7.4-alt1
   status: newest
   summary: Terminal Network scanner & diagnostic tool with modern TUI.
   maintainers:
@@ -44,27 +45,12 @@
   srcname: netscanner
   binname: netscanner
   visiblename: netscanner
-  version: 0.6.43
-  origversion: 0.6.43-1
+  version: 0.7.4
+  origversion: 0.7.4-1
   status: newest
   summary: Network scanner
   licenses:
     - MIT
-- repo: fedora_39
-  subrepo: release
-  srcname: netscanner
-  binnames:
-    - netscanner
-    - golang-github-r4ygm-netscanner-devel
-  visiblename: netscanner
-  version: "0"
-  origversion: 0-0.9.20201116git8baab36.fc39
-  status: outdated
-  summary: TCP/UDP scanner to find open or closed ports
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: netscanner
@@ -113,7 +99,7 @@
 - repo: homebrew
   srcname: netscanner
   visiblename: netscanner
-  version: 0.6.43
+  version: 0.7.4
   origversion: null
   status: newest
   summary: Network scanner with features like WiFi scanning, packetdump and more
@@ -132,7 +118,7 @@
   visiblename: netscanner
   version: 0.6.43
   origversion: 0.6.43-0kali1
-  status: newest
+  status: outdated
   maintainers:
     - devel@kali.org
     - contact@arszilla.com
@@ -144,8 +130,8 @@
   srcname: netscanner
   binname: netscanner
   visiblename: netscanner
-  version: 0.6.43
-  origversion: 0.6.43-1
+  version: 0.7.4
+  origversion: 0.7.4-1
   status: newest
   summary: Network scanner
   licenses:
@@ -155,8 +141,8 @@
   srcname: netscanner
   binname: netscanner
   visiblename: netscanner
-  version: 0.6.43
-  origversion: 0.6.43-1
+  version: 0.7.4
+  origversion: 0.7.4-1
   status: newest
   summary: Network scanner
   licenses:
@@ -166,8 +152,8 @@
   srcname: netscanner
   binname: netscanner
   visiblename: netscanner
-  version: 0.6.43
-  origversion: 0.6.43-1
+  version: 0.7.4
+  origversion: 0.7.4-1
   status: newest
   summary: Network scanner
   licenses:
@@ -227,26 +213,26 @@
     - raf@notashelf.dev
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: netscanner
   visiblename: netscanner
   version: 0.6.43
   origversion: null
-  status: newest
+  status: outdated
   summary: Network scanner with features like WiFi scanning, packetdump and more
   maintainers:
     - raf@notashelf.dev
   licenses:
     - MIT
-- repo: parabola
-  subrepo: extra
+- repo: nix_unstable
   srcname: netscanner
-  binname: netscanner
   visiblename: netscanner
   version: 0.6.43
-  origversion: 0.6.43-1
-  status: newest
-  summary: Network scanner
+  origversion: null
+  status: outdated
+  summary: Network scanner with features like WiFi scanning, packetdump and more
+  maintainers:
+    - raf@notashelf.dev
   licenses:
     - MIT
 - repo: void_x86_64
@@ -254,9 +240,9 @@
   srcname: netscanner
   binname: netscanner
   visiblename: netscanner
-  version: 0.6.41
-  origversion: 0.6.41_1
-  status: outdated
+  version: 0.7.4
+  origversion: 0.7.4_1
+  status: newest
   summary: Network scanner & diagnostic tool with modern TUI
   maintainers:
     - bnyro@tutanota.com
