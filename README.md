@@ -14,14 +14,14 @@ x install netscanner
 
 ## Code insight
 
-Total: **9,276** lines of code across **45** files in the top 5 languages.
+Total: **9,305** lines of code across **45** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 9,170 | 485 | 1,029 | 40 |
-| Toml | 99 | 1 | 5 | 2 |
+| Rust | 9,196 | 488 | 1,030 | 40 |
+| Toml | 102 | 4 | 6 | 2 |
 | Json | 7 | 0 | 0 | 1 |
-| Markdown | 0 | 236 | 43 | 2 |
+| Markdown | 0 | 242 | 47 | 2 |
 
 ## Source
 
@@ -31,26 +31,26 @@ Total: **9,276** lines of code across **45** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.7.4` (2026-12-01)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-29
 
 ## Popularity
 
-- **Stars**: 1,924 · **Forks**: 64 · **Open issues**: 47 · **Contributors**: 15
+- **Stars**: 1,926 · **Forks**: 64 · **Open issues**: 47 · **Contributors**: 15
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 14 · **Open PRs**: 0 · **Closed issues**: 41 · **Open issues**: 6 · **Commits**: 196
+- **Releases**: 22 · **Merged PRs**: 14 · **Open PRs**: 0 · **Closed issues**: 42 · **Open issues**: 5 · **Commits**: 197
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 1 | 0 | 1 | 0 | 0 |
-| last60d | 2026-10-30 | 2 | 1 | 0 | 1 | 0 | 12 |
-| 90d | 2026-09-30 | 2 | 1 | 0 | 1 | 0 | 12 |
-| last180d | 2026-07-02 | 3 | 1 | 0 | 1 | 0 | 12 |
-| 360d | 2026-01-03 | 4 | 2 | 0 | 3 | 1 | 22 |
-| last720d | 2025-01-08 | 5 | 3 | 0 | 12 | 2 | 26 |
+| 30d | 2026-11-30 | 2 | 1 | 0 | 1 | 0 | 1 |
+| last60d | 2026-10-31 | 2 | 1 | 0 | 1 | 0 | 13 |
+| 90d | 2026-10-01 | 2 | 1 | 0 | 1 | 0 | 13 |
+| last180d | 2026-07-03 | 3 | 1 | 0 | 1 | 0 | 13 |
+| 360d | 2026-01-04 | 4 | 2 | 0 | 4 | 0 | 23 |
+| last720d | 2025-01-09 | 5 | 3 | 0 | 13 | 1 | 27 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for netscanner lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:53:18Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:17:25Z._
